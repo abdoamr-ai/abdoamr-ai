@@ -12,8 +12,9 @@ wrong. I apply the same discipline to my own tooling: I work with AI coding agen
 (Claude Code, Codex) through a shared project knowledge base, scoped tools such as an
 MCP server, and reusable release and recovery procedures.
 
-**Currently:** technical co-owner of a company-wide AI assistant used through Slack and
-coding agents.
+**How I work:** I take systems end to end on my own, from architecture through release
+and live operation. I moved from customer support into a new AI initiative and became the
+sole engineer behind its production agents and automation.
 
 #### Selected work
 
