@@ -1,8 +1,10 @@
 ### Hi, I'm Abdo
 
-I build AI agents and automation that run real operations unattended: support agents
-that work Zendesk tickets end to end, RAG systems that are evaluated before and after
-every release, and backend services that take repetitive checking off people's plates.
+I'm an AI and automation engineer. I build AI agents, multi-agent systems, RAG, and
+workflow automation that run real operations unattended: support agents that work
+Zendesk tickets end to end, an orchestrator that routes each case to specialist
+sub-agents, RAG systems that are evaluated before and after every release, and backend
+services that take repetitive checking off people's plates.
 Most of my production work runs on **n8n**, **PostgreSQL** and **Next.js**, hosted on
 **Railway**.
 
@@ -12,9 +14,9 @@ wrong. I apply the same discipline to my own tooling: I work with AI coding agen
 (Claude Code, Codex) through a shared project knowledge base, scoped tools such as an
 MCP server, and reusable release and recovery procedures.
 
-**How I work:** I take systems end to end on my own, from architecture through release
-and live operation. I moved from customer support into a new AI initiative and became the
-sole engineer behind its production agents and automation.
+**How I work:** I own systems end to end, from architecture and build to release,
+hosting, and daily operation, working directly with leadership to turn business goals
+into system designs. When our AI director left, he recommended me as his successor.
 
 #### Selected work
 
